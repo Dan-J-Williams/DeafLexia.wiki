@@ -4,12 +4,12 @@ The team
 
 Schedule
 
-Design:
+Design
 - The game
 - Platform
 - Brand and audience
 
-Art:
+Art
 - UI concepts
 - Asset concepts
 
