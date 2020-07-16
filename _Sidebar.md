@@ -1,6 +1,6 @@
 [Home](https://github.com/Dan-J-Williams/DeafLexia/wiki)
 
-The team
+[The team](https://github.com/Dan-J-Williams/DeafLexia/wiki/The-team)
 
 Schedule
 
@@ -14,8 +14,8 @@ Art
 - Asset concepts
 
 Technical
-- Software and services
-- Coding conventions
-- Feature implementation
-- Branching
+- [Software and services](https://github.com/Dan-J-Williams/DeafLexia/wiki/Software-and-services)
+- [Coding conventions](https://github.com/Dan-J-Williams/DeafLexia/wiki/Coding-conventions)
+- [Feature implementation](https://github.com/Dan-J-Williams/DeafLexia/wiki/Feature-implementation)
+- [Branching](https://github.com/Dan-J-Williams/DeafLexia/wiki/Branching)
 - [Archiving](https://github.com/Dan-J-Williams/DeafLexia/wiki/Archiving)
