@@ -6,7 +6,7 @@ Timeline
 
 Design
 - [The game](https://github.com/Dan-J-Williams/DeafLexia/wiki/The-game)
-- [Platform](https://github.com/Dan-J-Williams/DeafLexia/wiki/Platform)
+- [Platform and accessibility](https://github.com/Dan-J-Williams/DeafLexia/wiki/Platform-and-accessibility)
 - [Audience](https://github.com/Dan-J-Williams/DeafLexia/wiki/Audience)
 
 Art
