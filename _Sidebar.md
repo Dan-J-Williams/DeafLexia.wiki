@@ -2,15 +2,15 @@
 
 [The team](https://github.com/Dan-J-Williams/DeafLexia/wiki/The-team)
 
-Schedule
+Timeline
 
 Design
-- The game
-- Platform
-- Brand and audience
+- [The game](https://github.com/Dan-J-Williams/DeafLexia/wiki/The-game)
+- [Platform](https://github.com/Dan-J-Williams/DeafLexia/wiki/Platform)
+- [Audience](https://github.com/Dan-J-Williams/DeafLexia/wiki/Audience)
 
 Art
-- UI concepts
+- [UI concepts]
 - Asset concepts
 
 Technical
