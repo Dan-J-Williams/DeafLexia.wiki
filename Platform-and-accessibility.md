@@ -1,0 +1,1 @@
+The game will be initially targeted to PC and tablet, because larger screens allow for larger font sizes and sign pictures for the best readability. 
