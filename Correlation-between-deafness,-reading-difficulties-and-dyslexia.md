@@ -1,0 +1,3 @@
+A study by the Nuffield Foundation – a charitable trust focused on improving social well-being through projects in education and social policy - was done with 141 deaf children between the ages of 11 and 12. 82 of these communicated verbally (oral deaf) and 59 used sign language. 
+
+Of the two groups 48% of the oral deaf children and 82% of the signing children showed below average reading levels. Another important finding was that spelling is often a relative strength of deaf children and may offer a means of improving literacy. 
