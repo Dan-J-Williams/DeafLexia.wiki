@@ -16,6 +16,6 @@ Art
 Technical
 - [Software and services](https://github.com/Dan-J-Williams/DeafLexia/wiki/Software-and-services)
 - [Coding conventions](https://github.com/Dan-J-Williams/DeafLexia/wiki/Coding-conventions)
-- [Feature implementation](https://github.com/Dan-J-Williams/DeafLexia/wiki/Feature-implementation)
+- [Feature implementation process](https://github.com/Dan-J-Williams/DeafLexia/wiki/Feature-implementation-process)
 - [Branching](https://github.com/Dan-J-Williams/DeafLexia/wiki/Branching)
 - [Archiving](https://github.com/Dan-J-Williams/DeafLexia/wiki/Archiving)
