@@ -1,0 +1,1 @@
+Australian children from the ages of 6 to 12 who are hearing impaired and dyslexic or have reading difficulties. In particular, it will be targeted at those who sign with Auslan.
