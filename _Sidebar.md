@@ -1,4 +1,4 @@
-Home
+[Home](https://github.com/Dan-J-Williams/DeafLexia/wiki)
 
 The team
 
