@@ -10,7 +10,7 @@ Design
 - [Audience](https://github.com/Dan-J-Williams/DeafLexia/wiki/Audience)
 
 Art
-- [UI concepts]
+- [UI concepts](https://github.com/Dan-J-Williams/DeafLexia/wiki/UI-concepts)
 - Asset concepts
 
 Technical
