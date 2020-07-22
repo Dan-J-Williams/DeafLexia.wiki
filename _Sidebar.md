@@ -14,7 +14,7 @@ Art
 - Asset concepts
 
 Technical
-- [Software and services](https://github.com/Dan-J-Williams/DeafLexia/wiki/Software-and-services)
+- [Software and tools](https://github.com/Dan-J-Williams/DeafLexia/wiki/Software-and-tools)
 - [Coding conventions](https://github.com/Dan-J-Williams/DeafLexia/wiki/Coding-conventions)
 - [Feature implementation process](https://github.com/Dan-J-Williams/DeafLexia/wiki/Feature-implementation-process)
 - [Branching](https://github.com/Dan-J-Williams/DeafLexia/wiki/Branching)
