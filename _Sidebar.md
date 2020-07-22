@@ -2,6 +2,8 @@
 
 [The team](https://github.com/Dan-J-Williams/DeafLexia/wiki/The-team)
 
+[Relevant research](https://github.com/Dan-J-Williams/DeafLexia/wiki/Relevant-research)
+
 Timeline
 
 Design
@@ -19,5 +21,3 @@ Technical
 - [Feature implementation process](https://github.com/Dan-J-Williams/DeafLexia/wiki/Feature-implementation-process)
 - [Branching](https://github.com/Dan-J-Williams/DeafLexia/wiki/Branching)
 - [Archiving](https://github.com/Dan-J-Williams/DeafLexia/wiki/Archiving)
-
-[Relevant research](https://github.com/Dan-J-Williams/DeafLexia/wiki/Relevant-research)
